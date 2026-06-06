@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masahati - Login medecin </title>
+    <link rel="stylesheet" href="style2.css">
+    <style>
+
+        input[type="text"], 
+        input[type="password"] {
+            width: 300px; 
+            padding: 10px;
+            box-sizing: border-box;
+            display: block; 
+            margin-top: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .back-btn-link {
+            text-decoration: none;
+            padding: 10px 20px;
+            background-color: #f8f9fa;
+            color: #333;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .back-btn-link:hover {
+            background-color: #e2e6ea;
+        }
+
+        .primary-btn {
+            padding: 10px 25px;
+            background-color: #e40000;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .primary-btn:hover {
+            background-color: #b30000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="form-section">
+            <h1 class="welcome-title">Masahati Login medecin </h1>
+            
+            <form id="loginForm" action="traitement_login.php" method="POST">   
+
+                <div class="input-group">
+                    <label for="pseudo">CNOM:</label>
+                    <input type="text" id="CNOM" name="CNOM" required>
+                </div>                                 
+                
+                <div class="input-group">
+                    <label for="pseudo">Email:</label>
+                    <input type="text" id="Email" name="Email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="mot_de_passe">Mot de passe :</label>
+                    <input type="password" id="mot_de_passe" name="mot_de_passe" required>
+                </div>
+
+                <div class="button-group">
+                    <a href="index1.html" class="back-btn-link">Inscription</a>
+                    <button type="submit" class="primary-btn">Log in</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="image-section">
+            <img src="monlogo.JPG" alt="Logo Masahati">
+        </div>
+    </div>
+</body>
+</html>

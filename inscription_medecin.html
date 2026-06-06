@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masahati - Enregistrement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-section">
+            <h1 class="welcome-title">Bienvenue Masahati avec vous</h1>
+
+            <form id="registration-form" action="traitement_inscription_medecin.php" method="POST">
+                <div class="input-group">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="ville">Ville</label>
+                    <input type="text" id="ville" name="ville" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone" pattern="[0-9]{8,15}" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="cnom">CNOM</label>
+                    <input type="text" id="cnom" name="cnom" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="specialite">Spécialité</label>
+                    <input type="text" id="specialite" name="specialite" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="mot_de_passe">Mot de passe</label>
+                    <input type="password" id="mot_de_passe" name="mot_de_passe" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="confirm_password">Confirmation du mot de passe</label>
+                    <input type="password" id="confirm_password" name="confirm_password" required>
+                </div>
+                
+                <div class="button-group">
+                    <button type="submit" class="btn btn-red">S'inscrire</button>
+                    <a href="medecin_login.html" class="btn btn-secondary">Connexion Médecin</a>
+                </div>
+
+            </form>
+        </div>
+
+        <div class="logo-section">
+            <img src="monlogo.JPG" alt="Logo Masahati Emergency Medicine">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+
+<title>Réservation</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+}
+
+.container{
+    width:700px;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.title{
+    color:#cc0000;
+    margin-bottom:30px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+.input-group input,
+.input-group select,
+textarea{
+
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+.btn{
+    background:#cc0000;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    cursor:pointer;
+    border-radius:4px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#990000;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2 class="title">
+Prendre un Rendez-vous
+</h2>
+
+<form action="save_rdv.php" method="POST">
+
+<div class="input-group">
+
+<label>Choisir Docteur</label>
+
+<select name="doctor_id">
+
+<option value="1">Dr Ahmed</option>
+<option value="2">Dr Sana</option>
+<option value="3">Dr Mohamed</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Date</label>
+
+<input type="date" name="date_rdv" required>
+
+</div>
+
+<div class="input-group">
+
+<label>Heure</label>
+
+<input type="time" name="heure_rdv" required>
+
+</div>
+
+<div class="input-group">
+
+<label>Description</label>
+
+<textarea name="description"></textarea>
+
+</div>
+
+<button class="btn">
+Confirmer Rendez-vous
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

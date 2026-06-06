@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Prendre Rendez-vous</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            display: flex;
+            min-height: 600px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .form-section {
+            flex: 1;
+            padding: 40px;
+        }
+
+        .welcome-title {
+            color: #cc0000;
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .input-group input,
+        .input-group select,
+        .input-group textarea {
+
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border: none;
+            background: #cc0000;
+            color: white;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #a00000;
+        }
+
+        .rdv-list {
+            margin-top: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th {
+            background: #cc0000;
+            color: white;
+            padding: 12px;
+        }
+
+        table td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo-section {
+            flex: 1;
+        }
+
+        .logo-section img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="form-section">
+
+        <h2 class="welcome-title">
+            Prendre un Rendez-vous
+        </h2>
+
+        <form id="rdvForm">
+
+            <div class="input-group">
+                <label>Nom Patient</label>
+                <input type="text" id="nom">
+            </div>
+
+            <div class="input-group">
+                <label>Docteur</label>
+
+                <select id="docteur">
+                    <option>Dr Ahmed</option>
+                    <option>Dr Mohamed</option>
+                    <option>Dr Sana</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Date</label>
+                <input type="date" id="date">
+            </div>
+
+            <div class="input-group">
+                <label>Heure</label>
+                <input type="time" id="heure">
+            </div>
+
+            <div class="input-group">
+                <label>Description</label>
+                <textarea id="description"></textarea>
+            </div>
+
+            <button type="button"
+                    class="btn"
+                    onclick="ajouterRDV()">
+
+                Confirmer Rendez-vous
+            </button>
+
+        </form>
+
+        <div class="rdv-list">
+
+            <h3>Mes Rendez-vous</h3>
+
+            <table id="tableRDV">
+
+                <thead>
+                    <tr>
+                        <th>Patient</th>
+                        <th>Docteur</th>
+                        <th>Date</th>
+                        <th>Heure</th>
+                        <th>Statut</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <div class="logo-section">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1200">
+    </div>
+
+</div>
+
+<script>
+
+function ajouterRDV() {
+
+    let nom = document.getElementById("nom").value;
+    let docteur = document.getElementById("docteur").value;
+    let date = document.getElementById("date").value;
+    let heure = document.getElementById("heure").value;
+
+    let table = document.getElementById("tableRDV")
+                .getElementsByTagName("tbody")[0];
+
+    let row = table.insertRow();
+
+    row.insertCell(0).innerHTML = nom;
+    row.insertCell(1).innerHTML = docteur;
+    row.insertCell(2).innerHTML = date;
+    row.insertCell(3).innerHTML = heure;
+    row.insertCell(4).innerHTML =
+        "<span style='color:orange'>En attente</span>";
+
+    document.getElementById("rdvForm").reset();
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masahati - Localisation et Spécialité</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-section">
+            <h1 class="welcome-title">Masahti Service d'urgence</h1>
+            
+            <form id="specialityForm" action="traitement.php" method="POST">
+                
+                <div class="input-group">
+                    <label for="location">📍 Localisation :</label>
+                    <select id="location" name="location" required>
+                        <option value="">-- Sélectionnez une Ville --</option>
+                        <option value="tunis">Tunis</option>
+                        <option value="sfax">Sfax</option>
+                        <option value="sousse">Sousse</option>
+                        <option value="gabes">Gabès</option>
+                        <option value="Nabeul">Nabeul</option>
+                        <option value="Jendouba">Jendouba</option>
+                        <option value="Gasrine">Gasrine</option>
+                        <option value="Benzart">Benzart</option>
+                        <option value="siliena">siliena</option>
+                        </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="speciality">🧑‍⚕️ Spécialiste recherché :</label>
+                    <select id="speciality" name="speciality" required>
+                        <option value="">-- Sélectionnez une Spécialité --</option>
+                        <option value="pediatrie">Pédiatrie</option>
+                        <option value="cardiologie">Cardiologie</option>
+                        <option value="dermatologie">Dermatologie</option>
+                        <option value="pedologue">Pédologue</option>
+                        <option value="generaliste">Médecine Générale</option>
+                        <option value="neurologue">neurologue</option>
+                        </select>
+                </div>
+
+                <div class="button-group">
+                    <a href="index.php" class="back-btn-link">Précédent</a>
+                    <button type="submit" class="primary-btn">Rechercher les Spécialistes</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="image-section">
+            <img src="monlogo.JPG" alt="Logo Emergency Medicine Masahati">
+        </div>
+    </div>
+    
+    </body>
+</html>
